@@ -1,0 +1,14 @@
+{
+    "bot_master": {
+        "token": "8319918967:AAHhhgCokBRNdvjfNe4XgESgxqOFng5I",
+        "shop_name": "Master Shein Shop",
+        "support_username": "Aayushmaann",
+        "admin_ids": [
+            8409875544
+        ],
+        "upi_id": "Ayushm@upi",
+        "status": "ON",
+        "created_at": "2026-02-19T14:50:00.000000",
+        "data_file": "bot_data_master.json"
+    }
+}

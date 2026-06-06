@@ -1,0 +1,63 @@
+{
+  "orders": {},
+  "services": {
+    "500": {
+      "name": "500 Pe 500",
+      "price": 8,
+      "pricing": [
+        {
+          "min_qty": 1,
+          "max_qty": 100,
+          "price": 8
+        }
+      ],
+      "stock": []
+    },
+    "1000": {
+      "name": "1000 Pe 1000",
+      "price": 30,
+      "pricing": [
+        {
+          "min_qty": 1,
+          "max_qty": 100,
+          "price": 30
+        }
+      ],
+      "stock": []
+    },
+    "2000": {
+      "name": "2000 Pe 2000",
+      "price": 37,
+      "pricing": [
+        {
+          "min_qty": 1,
+          "max_qty": 100,
+          "price": 37
+        }
+      ],
+      "stock": []
+    },
+    "4000": {
+      "name": "4000 Pe 4000",
+      "price": 90,
+      "pricing": [
+        {
+          "min_qty": 1,
+          "max_qty": 100,
+          "price": 102
+        }
+      ],
+      "stock": []
+    }
+  },
+  "all_users": [
+    8409781099
+  ],
+  "order_counter": 1,
+  "redeemed_coupons": {},
+  "payment_proofs": {},
+  "support_tickets": {},
+  "blocked_users": [],
+  "bot_status": "ON",
+  "last_backup": "2026-02-19T14:59:02.304051"
+}

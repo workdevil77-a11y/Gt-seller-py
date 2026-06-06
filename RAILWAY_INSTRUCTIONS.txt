@@ -1,0 +1,20 @@
+# Railway Deployment Guide
+
+Yeh `railway` folder Railway par host karne ke liye ready hai. 
+
+## Kaise Host Karein (via GitHub - Recommended)
+1. Apne GitHub account par ek naya repository (repo) banayein.
+2. Is `railway` folder ke saare files ko us nayi repo mein upload kar dein.
+3. [Railway.app](https://railway.app) par login karein.
+4. `New Project` > `Deploy from GitHub repo` select karein aur apni repo choose karein.
+5. Railway khud detect kar lega aur bot ko start kar dega (kyunki `Procfile` already bani hui hai "worker: python main.py" ke saath).
+
+## Kaise Host Karein (via Railway CLI)
+1. Agar aapke paas Railway CLI hai, toh is `railway` folder ko terminal mein open karein.
+2. `railway login` command chalayein.
+3. `railway init` chalakar ek naya project banayein.
+4. `railway up` chalakar apna bot host karein.
+
+**Dhyan Rakhein**:
+- Agar aap multiple bots run karna chahte hain instead of ek single bot, toh aap `Procfile` mein `worker: python main.py` ki jagah `worker: python manager.py` likh sakte hain.
+- Telegram Bot Railway par aasaani se chalega 24/7. Wait process webserver nahi banayegi kyunki bot polling use karta hai, isliye `worker` type use kiya gaya hai.
